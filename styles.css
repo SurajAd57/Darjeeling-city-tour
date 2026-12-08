@@ -11,15 +11,24 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 
 body {
   margin: 0;
-  background: var(--paper);
+  background:
+    radial-gradient(ellipse at 92% 18%, rgba(201, 119, 62, 0.045), transparent 28rem),
+    var(--paper);
   color: var(--ink);
   font-family: "Segoe UI", Roboto, Arial, sans-serif;
   line-height: 1.65;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -0.025em;
 }
 
 a {
@@ -65,12 +74,32 @@ section[id] {
 }
 
 .navbar .nav-link {
+  position: relative;
   color: rgba(255, 255, 255, 0.88);
+  transition: color 220ms ease;
+}
+
+.navbar .nav-link::after {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.3rem;
+  left: 0.5rem;
+  height: 1px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: #e6b37f;
+  content: "";
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .navbar .nav-link:hover,
 .navbar .nav-link:focus-visible {
   color: #fff;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link:focus-visible::after {
+  transform: scaleX(1);
 }
 
 .language-control .form-select {
@@ -126,7 +155,9 @@ section[id] {
 .hero::before {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(15, 37, 29, 0.82), rgba(15, 37, 29, 0.35));
+  background:
+    linear-gradient(100deg, rgba(15, 37, 29, 0.86) 4%, rgba(15, 37, 29, 0.66) 48%, rgba(15, 37, 29, 0.2) 100%),
+    linear-gradient(0deg, rgba(15, 37, 29, 0.16), transparent 55%);
   content: "";
 }
 
@@ -139,9 +170,9 @@ section[id] {
 
 .hero h1 {
   max-width: 15ch;
-  font-size: clamp(2.2rem, 5vw, 3.8rem);
-  font-weight: 800;
-  line-height: 1.08;
+  font-size: clamp(2.7rem, 6vw, 5rem);
+  font-weight: 700;
+  line-height: 1.02;
   text-wrap: balance;
 }
 
@@ -162,9 +193,10 @@ section[id] {
 
 .hero-image {
   width: min(100%, 390px);
-  height: 270px;
-  border: 5px solid rgba(255, 255, 255, 0.9);
+  height: 300px;
+  border: 7px solid rgba(255, 255, 255, 0.92);
   object-fit: cover;
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.24);
 }
 
 .section-space {
@@ -184,13 +216,13 @@ section[id] {
 .section-heading h2 {
   margin: 0;
   color: var(--forest-dark);
-  font-size: clamp(1.7rem, 3vw, 2.2rem);
-  font-weight: 750;
+  font-size: clamp(1.9rem, 3.5vw, 2.65rem);
+  font-weight: 700;
 }
 
 .accent-pill {
-  width: 3rem;
-  height: 0.45rem;
+  width: 2.8rem;
+  height: 0.25rem;
   flex: 0 0 auto;
   border-radius: 999px;
   background: var(--accent);
@@ -204,10 +236,10 @@ section[id] {
 .content-card,
 .destination-card {
   overflow: hidden;
-  border: 1px solid rgba(33, 75, 59, 0.08);
-  border-radius: 1rem;
+  border: 1px solid rgba(33, 75, 59, 0.07);
+  border-radius: 1.15rem;
   background: #fff;
-  box-shadow: var(--card-shadow);
+  box-shadow: 0 0.5rem 1.5rem rgba(23, 58, 45, 0.055);
 }
 
 .content-card h3,
@@ -230,17 +262,27 @@ section[id] {
 }
 
 .destination-card {
-  transition: transform 180ms ease, box-shadow 180ms ease;
+  transform: translateZ(0);
+  transition:
+    transform 620ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 620ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 320ms ease;
 }
 
 .destination-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 1rem 2rem rgba(23, 58, 45, 0.14);
+  transform: translate3d(0, -6px, 0);
+  border-color: rgba(201, 119, 62, 0.25);
+  box-shadow: 0 1.3rem 2.6rem rgba(23, 58, 45, 0.13);
 }
 
 .destination-image {
   height: 210px;
   object-fit: cover;
+  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.destination-card:hover .destination-image {
+  transform: scale(1.045);
 }
 
 .destination-card .card-body {
@@ -249,6 +291,15 @@ section[id] {
 
 .destination-card .btn {
   align-self: flex-start;
+  transition:
+    color 240ms ease,
+    background-color 240ms ease,
+    border-color 240ms ease,
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.destination-card .btn:hover {
+  transform: translateY(-2px);
 }
 
 .food-icon {
@@ -303,12 +354,19 @@ section[id] {
 .btn-primary {
   border-color: var(--forest);
   background: var(--forest);
+  transition:
+    background-color 240ms ease,
+    border-color 240ms ease,
+    box-shadow 320ms ease,
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .btn-primary:hover,
 .btn-primary:focus {
   border-color: var(--forest-dark);
   background: var(--forest-dark);
+  box-shadow: 0 0.5rem 1.2rem rgba(23, 58, 45, 0.2);
+  transform: translateY(-2px);
 }
 
 .btn-outline-primary {
@@ -321,6 +379,18 @@ section[id] {
   border-color: var(--forest);
   background: var(--forest);
   color: #fff;
+}
+
+.btn-outline-primary {
+  transition:
+    color 240ms ease,
+    background-color 240ms ease,
+    border-color 240ms ease,
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-outline-primary:hover {
+  transform: translateY(-2px);
 }
 
 .form-status {
@@ -347,6 +417,79 @@ section[id] {
   border-radius: 1rem;
 }
 
+.hero .eyebrow,
+.hero h1,
+.hero .lead,
+.hero .mt-4,
+.hero-image {
+  animation: hero-arrive 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero h1 {
+  animation-delay: 90ms;
+}
+
+.hero .lead {
+  animation-delay: 180ms;
+}
+
+.hero .mt-4 {
+  animation-delay: 270ms;
+}
+
+.hero-image {
+  animation-delay: 180ms;
+}
+
+@keyframes hero-arrive {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+html[data-motion="on"] .reveal-on-scroll {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition:
+    opacity 760ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+    transform 760ms cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html[data-motion="on"] .reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+.destination-card.filter-exit {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0) scale(0.985);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.destination-card.filter-enter {
+  animation: card-arrive 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes card-arrive {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
 @media (max-width: 767.98px) {
   .hero {
     min-height: 380px;
@@ -368,9 +511,18 @@ section[id] {
     scroll-behavior: auto;
   }
 
+  html[data-motion="on"] .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+
   *,
   *::before,
   *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
