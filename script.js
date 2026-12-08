@@ -1,46 +1,42 @@
-// Smooth scroll offset for sticky navbar
-$(document).on('click', 'a[href^="#"]', function (e) {
-  var target = $(this.getAttribute('href'));
-  if (target.length) {
-    e.preventDefault();
-    var offset = 70;
-    $('html, body').stop().animate({
-      scrollTop: target.offset().top - offset
-    }, 600);
-  }
+const imageModal = document.getElementById('imageModal');
+const modalImage = document.getElementById('modalImg');
+const modalTitle = document.getElementById('imageModalTitle');
+
+imageModal.addEventListener('show.bs.modal', (event) => {
+  const trigger = event.relatedTarget;
+  if (!(trigger instanceof HTMLElement)) return;
+
+  modalImage.src = trigger.dataset.image;
+  modalImage.alt = trigger.dataset.imageAlt || '';
+  modalTitle.textContent = trigger.dataset.imageTitle || 'Photo preview';
 });
 
-// Attraction image viewer
-$('.view-img').on('click', function () {
-  var url = $(this).data('img');
-  $('#modalImg').attr('src', url);
-  var modal = new bootstrap.Modal(document.getElementById('imgModal'));
-  modal.show();
+imageModal.addEventListener('hidden.bs.modal', () => {
+  modalImage.removeAttribute('src');
+  modalImage.alt = '';
 });
 
-// Contact form validation (demo)
-$('#contactForm').on('submit', function (e) {
-  e.preventDefault();
-  var name = $('#name').val().trim();
-  var email = $('#email').val().trim();
-  var msg = $('#msg').val().trim();
-  if (!name || !email || !msg) {
-    alert('Please fill all fields.');
-    return;
-  }
-  $(this).find('button[type="submit"]').prop('disabled', true).text('Sending...');
-  setTimeout(() => {
-    alert('Thanks ' + name + '! Your request has been sent (demo).');
-    $('#contactForm')[0].reset();
-    $('#contactForm').find('button[type="submit"]').prop('disabled', false).text('Send Request');
-  }, 900);
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+
+contactForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  formStatus.textContent = `Thanks, ${name}. The form is complete, but this demo does not send or store your details.`;
 });
 
-// Navbar opacity on scroll
-$(window).on('scroll', function () {
-  if ($(this).scrollTop() > 20) {
-    $('.navbar').css('opacity', '0.98');
-  } else {
-    $('.navbar').css('opacity', '1');
-  }
+const visitDate = document.getElementById('visitDate');
+const today = new Date();
+today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+visitDate.min = today.toISOString().slice(0, 10);
+
+document.getElementById('currentYear').textContent = String(new Date().getFullYear());
+
+const navMenu = document.getElementById('navmenu');
+navMenu.querySelectorAll('.nav-link').forEach((link) => {
+  link.addEventListener('click', () => {
+    if (window.matchMedia('(max-width: 991.98px)').matches) {
+      bootstrap.Collapse.getInstance(navMenu)?.hide();
+    }
+  });
 });
