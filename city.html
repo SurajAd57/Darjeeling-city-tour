@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discover Darjeeling • West Bengal</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent1: #ff7b7b;
+      --accent2: #7bdff6;
+      --accent3: #ffd97b;
+      --card-glow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #62943a 0%, #0d936f 100%);
+      color: #1b2a33;
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, var(--accent2), var(--accent1));
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero {
+      background-image: url(teaback.png);
+      background-size: cover;
+      background-position: center;
+      min-height: 420px;
+      position: relative;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10, 10, 20, 0.35), rgba(10, 10, 20, 0.25));
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: 800;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero p.lead {
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .accent-pill {
+      background: linear-gradient(90deg, var(--accent1), var(--accent3));
+      height: 8px;
+      width: 56px;
+      border-radius: 20px;
+    }
+
+    .attraction-card img {
+      height: 180px;
+      object-fit: cover;
+      border-radius: .5rem;
+      transition: transform .35s ease;
+    }
+
+    .attraction-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .restaurant-list .badge {
+      font-weight: 600;
+    }
+
+    .event-item {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: var(--card-glow);
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 320px;
+      border-radius: 12px;
+      border: 0;
+    }
+
+    footer {
+      padding: 28px 0;
+      background: linear-gradient(90deg, #f8fbff, #fffaf3);
+      border-top: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    @media (max-width: 576px) {
+      .hero {
+        min-height: 340px;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .glow {
+      box-shadow: 0 8px 30px rgba(123, 223, 246, 0.18);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><i class="bi bi-tree-fill"></i> Darjeeling</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link text-white" href="#intro">Introduction</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#attractions">Attractions</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#restaurants">Restaurants</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#things">Things to Do</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#events">Local Events</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container text-white">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <h1>Darjeeling — Queen of the Hills</h1>
+          <p class="lead">Tea gardens, rolling mountain views of Kanchenjunga, colonial charm and the famous Darjeeling Himalayan Railway.</p>
+          <div class="mt-3">
+            <a href="#attractions" class="btn btn-light btn-lg me-2">Explore Attractions</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Book a Tour</a>
+          </div>
+        </div>
+        <div class="col-md-5 d-none d-md-block text-end">
+          <img src="toy_train.png" alt="toy train" class="rounded shadow glow" style="max-width:78%; border:6px solid rgba(253, 253, 253, 0.999)">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTRODUCTION -->
+  <section id="intro">
+    <div class="container">
+      <div class="section-title mb-4">
+        <div class="accent-pill"></div>
+        <h2>Introduction</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="card p-4" style="border-radius:16px; box-shadow:var(--card-glow);">
+            <h4>About Darjeeling</h4>
+            <p>Darjeeling is a picturesque hill station in the Indian state of West Bengal. Known worldwide for its tea plantations, panoramic views of the Himalayas including Mount Kanchenjunga, and the UNESCO-recognised Darjeeling Himalayan Railway (the toy train), it blends nature, colonial-era architecture, and vibrant local culture.</p>
+            <div class="row">
+              <div class="col-sm-6">
+                <ul>
+                  <li>State: West Bengal</li>
+                  <li>Famous for: Darjeeling Tea</li>
+                  <li>Altitude: ~2,042 m</li>
+                </ul>
+              </div>
+              <div class="col-sm-6">
+                <ul>
+                  <li>Best time to visit: Oct - Dec, Mar - May</li>
+                  <li>Language: Nepali, Bengali, English</li>
+                  <li>Population: Small hill-town community</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card p-3 text-center" style="border-radius:16px;">
+            <img src="tea_garden.png" class="img-fluid rounded mb-3" alt="tea garden">
+            <h5>Quick facts</h5>
+            <p class="mb-0">Famous Tea Estates • Scenic Sunrise Views • Rich Himalayan Flora & Culture</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATTRACTIONS -->
+  <section id="attractions" style="background:linear-gradient(180deg, rgba(255,255,255,0.9), transparent);">
+    <div class="container">
+      <div class="section-title mb-4">
+        <div class="accent-pill"></div>
+        <h2>Top Attractions</h2>
+      </div>
+      <div class="row g-4">
+        <!-- Example Card -->
+        <div class="col-md-4">
+          <div class="card attraction-card p-3" style="border-radius:12px;">
+            <img src="kanchanjunga.png" class="w-100 mb-3 rounded" alt="Kanchenjunga">
+            <h5>View of Kanchenjunga</h5>
+            <p class="small">Catch breathtaking sunrises and clear views of the third highest mountain in the world from viewpoints like Tiger Hill.</p>
+            <button class="btn btn-sm btn-outline-primary view-img" data-img="kanchanjunga.png">View</button>
+          </div>
+        </div>
+        <!-- Repeat other cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- RESTAURANTS -->
+  <section id="restaurants">
+    <div class="container">
+      <div class="section-title mb-4">
+        <div class="accent-pill"></div>
+        <h2>Best Restaurants & Cafés</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-8">
+          <div class="list-group restaurant-list">
+            <div class="list-group-item list-group-item-action d-flex justify-content-between align-items-start p-4" style="border-radius:12px;">
+              <div>
+                <h5 class="mb-1">Kaleidoscope Café <span class="badge bg-warning text-dark ms-2">Café</span></h5>
+                <p class="small mb-1">Cozy spot with local snacks, great teas and bakery treats.</p>
+                <small>Location: Near Mall Road • Cuisine: Café & Continental</small>
+              </div>
+              <div class="text-end">
+                <div>Rating: <strong>4.4</strong> <i class="bi bi-star-fill text-warning"></i></div>
+                <a class="btn btn-sm btn-outline-secondary mt-2" href="#contact">Reserve</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3" style="border-radius:12px;">
+            <h5>Tips</h5>
+            <p class="small mb-0">Try local momos, Tibetan bread, and the variety of Darjeeling teas. Rooftop cafes give great views—go early for sunrise!</p>
+            <img src="momo.png" alt="Darjeeling tips" class="img-fluid mt-3 rounded shadow-sm">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THINGS TO DO -->
+  <section id="things" style="background:linear-gradient(180deg, rgba(255,250,240,0.8), rgba(250,255,255,0.9));">
+    <div class="container">
+      <div class="section-title mb-4">
+        <div class="accent-pill"></div>
+        <h2>Things to Do</h2>
+      </div>
+      <div class="row g-4">
+        <!-- Example Activity Card -->
+        <div class="col-md-4">
+          <div class="card p-4" style="border-radius:12px;">
+            <h5><i class="bi bi-sunrise-fill"></i> Sunrise at Tiger Hill</h5>
+            <p class="small">Watch a stunning sunrise with Kanchenjunga in the background — a must-do early morning trip.</p>
+          </div>
+        </div>
+        <!-- Repeat other activity cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCAL EVENTS -->
+  <section id="events">
+    <div class="container">
+      <div class="section-title mb-4">
+        <div class="accent-pill"></div>
+        <h2>Local Events & Festivals</h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="event-item mb-3">
+            <h5>Darjeeling Tea Festival</h5>
+            <p class="small mb-1">Celebration of the tea culture with tastings and workshops (usually Nov).</p>
+            <small class="text-muted">Good for: tea lovers, cultural visitors</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT + MAP -->
+  <section id="contact" style="padding-bottom:84px;">
+    <div class="container">
+      <div class="section-title mb-4">
+        <div class="accent-pill"></div>
+        <h2>Contact & Tours</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="card p-4" style="border-radius:12px;">
+            <h5>Plan Your Visit</h5>
+            <p class="small">For local tours, accommodations and bookings contact local operators or email us using the form. For emergencies call local help lines.</p>
+            <ul class="list-unstyled small">
+              <li><i class="bi bi-telephone-fill"></i> +91 98765 43343</li>
+              <li><i class="bi bi-envelope-fill"></i> infodarjeeling@gmail.com</li>
+              <li><i class="bi bi-geo-alt-fill"></i> Darjeeling, West Bengal, India</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center">
+    <p class="mb-0">&copy; 2025 Discover Darjeeling. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS Libraries -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Example JS for "View" buttons
+    $('.view-img').click(function () {
+      const imgSrc = $(this).data('img');
+      const modalHtml = `
+      <div class="modal fade show" style="display:block;" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Image Preview</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+              <img src="${imgSrc}" class="img-fluid rounded" alt="preview">
+            </div>
+          </div>
+        </div>
+      </div>`;
+      $('body').append(modalHtml);
+      $('.btn-close').click(function () { $('.modal').remove(); });
+    });
+  </script>
+
+</body>
+</html>
