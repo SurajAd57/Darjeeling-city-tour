@@ -18,27 +18,38 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
 
-  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Main navigation">
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
     <div class="container">
       <a class="navbar-brand" href="#home">
         <i class="bi bi-tree-fill" aria-hidden="true"></i> Darjeeling
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu"
-        aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+        aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria-label="toggleNavigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="navmenu">
         <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="#intro">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#attractions">Attractions</a></li>
-          <li class="nav-item"><a class="nav-link" href="#food">Food</a></li>
-          <li class="nav-item"><a class="nav-link" href="#things">Things to do</a></li>
-          <li class="nav-item"><a class="nav-link" href="#events">Culture</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Plan a visit</a></li>
+          <li class="nav-item"><a class="nav-link" href="#intro" data-i18n="navAbout">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#attractions" data-i18n="navAttractions">Attractions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#planner" data-i18n="navPlanner">Itinerary</a></li>
+          <li class="nav-item"><a class="nav-link" href="#food" data-i18n="navFood">Food</a></li>
+          <li class="nav-item"><a class="nav-link" href="#things" data-i18n="navThings">Things to do</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events" data-i18n="navCulture">Culture</a></li>
+          <li class="nav-item"><a class="nav-link" href="#visitor-guide" data-i18n="navGuide">Visitor guide</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navPlan">Plan a visit</a></li>
         </ul>
+        <div class="language-control ms-lg-3">
+          <label for="languagePicker" class="visually-hidden" data-i18n="languageLabel">Language</label>
+          <select class="form-select form-select-sm" id="languagePicker" aria-label="Language" data-i18n-aria-label="languageLabel">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="bn">বাংলা</option>
+            <option value="ne">नेपाली</option>
+          </select>
+        </div>
       </div>
     </div>
   </nav>
@@ -47,16 +58,16 @@
     <div class="container hero-content">
       <div class="row align-items-center g-4">
         <div class="col-md-7">
-          <p class="eyebrow">West Bengal, India</p>
-          <h1>Darjeeling, where the mountains meet the tea gardens</h1>
-          <p class="lead">Discover Himalayan views, hillside walks, local flavours and the heritage Darjeeling Himalayan Railway.</p>
+          <p class="eyebrow" data-i18n="heroEyebrow">West Bengal, India</p>
+          <h1 data-i18n="heroTitle">Darjeeling, where the mountains meet the tea gardens</h1>
+          <p class="lead" data-i18n="heroLead">Discover Himalayan views, hillside walks, local flavours and the heritage Darjeeling Himalayan Railway.</p>
           <div class="mt-4 d-flex flex-wrap gap-2">
-            <a href="#attractions" class="btn btn-light btn-lg">Explore Darjeeling</a>
-            <a href="#contact" class="btn btn-outline-light btn-lg">Plan your visit</a>
+            <a href="#attractions" class="btn btn-light btn-lg" data-i18n="heroExplore">Explore Darjeeling</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg" data-i18n="heroPlan">Plan your visit</a>
           </div>
         </div>
         <div class="col-md-5 d-none d-md-block text-center">
-          <img src="toy_train.png" alt="Darjeeling Himalayan Railway toy train"
+          <img src="toy_train.png" alt="Darjeeling Himalayan Railway toy train" data-i18n-alt="altHero"
             class="hero-image rounded-4 shadow-lg" width="600" height="400">
         </div>
       </div>
@@ -68,30 +79,30 @@
       <div class="container">
         <div class="section-heading mb-4">
           <span class="accent-pill" aria-hidden="true"></span>
-          <h2>Get to know Darjeeling</h2>
+          <h2 data-i18n="introTitle">Get to know Darjeeling</h2>
         </div>
         <div class="row g-4 align-items-stretch">
           <div class="col-lg-8">
             <article class="card content-card h-100">
               <div class="card-body p-4 p-lg-5">
-                <h3 class="h4">A Himalayan hill town with a remarkable heritage</h3>
-                <p>Set in the hills of West Bengal, Darjeeling is known for its tea, mountain scenery and the Darjeeling Himalayan Railway, a UNESCO World Heritage Site. Its neighbourhoods, monasteries and markets reflect a rich mix of Himalayan cultures.</p>
+                <h3 class="h4" data-i18n="introHeading">A Himalayan hill town with a remarkable heritage</h3>
+                <p data-i18n="introCopy">Set in the hills of West Bengal, Darjeeling is known for its tea, mountain scenery and the Darjeeling Himalayan Railway, a UNESCO World Heritage Site. Its neighbourhoods, monasteries and markets reflect a rich mix of Himalayan cultures.</p>
                 <ul class="fact-list mb-0">
-                  <li><strong>Region:</strong> West Bengal, India</li>
-                  <li><strong>Known for:</strong> Darjeeling tea and the Himalayan railway</li>
-                  <li><strong>Languages heard locally:</strong> Nepali, Bengali, Hindi and English</li>
-                  <li><strong>Travel note:</strong> Mountain weather and visibility can change quickly; check local conditions before setting out.</li>
+                  <li data-i18n="factRegion">Region: West Bengal, India</li>
+                  <li data-i18n="factKnown">Known for: Darjeeling tea and the Himalayan railway</li>
+                  <li data-i18n="factLanguages">Languages heard locally: Nepali, Bengali, Hindi and English</li>
+                  <li data-i18n="factWeather">Travel note: Mountain weather and visibility can change quickly; check local conditions before setting out.</li>
                 </ul>
               </div>
             </article>
           </div>
           <div class="col-lg-4">
             <article class="card content-card h-100">
-              <img src="tea_garden.png" class="card-img-top intro-image" alt="Tea plants growing on a Darjeeling hillside"
+              <img src="tea_garden.png" class="card-img-top intro-image" alt="Tea plants growing on a Darjeeling hillside" data-i18n-alt="altTea"
                 width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body p-4">
-                <h3 class="h5">A landscape shaped by tea</h3>
-                <p class="mb-0">Tea gardens cover the surrounding slopes. Ask before entering an estate, as visitor access and tours vary.</p>
+                <h3 class="h5" data-i18n="teaLandscapeTitle">A landscape shaped by tea</h3>
+                <p class="mb-0" data-i18n="teaLandscapeCopy">Tea gardens cover the surrounding slopes. Ask before entering an estate, as visitor access and tours vary.</p>
               </div>
             </article>
           </div>
@@ -103,89 +114,179 @@
       <div class="container">
         <div class="section-heading mb-2">
           <span class="accent-pill" aria-hidden="true"></span>
-          <h2>Places to explore</h2>
+          <h2 data-i18n="placesTitle">Places to explore</h2>
         </div>
-        <p class="section-intro mb-4">A few well-loved sights to help shape your itinerary. Opening arrangements and access can change, so check locally before travelling.</p>
-        <div class="row g-4">
+        <p class="section-intro mb-4" data-i18n="placesIntro">A few well-loved sights to help shape your itinerary. Opening arrangements and access can change, so check locally before travelling.</p>
+        <div class="filter-panel mb-4">
+          <div class="row g-3 align-items-end">
+            <div class="col-md-5">
+              <label for="attractionSearch" class="form-label" data-i18n="searchLabel">Search places</label>
+              <input id="attractionSearch" class="form-control" type="search" placeholder="Search by name or interest"
+                data-i18n-placeholder="searchPlaceholder">
+            </div>
+            <div class="col-md-4">
+              <label for="categoryFilter" class="form-label" data-i18n="filterLabel">Filter by interest</label>
+              <select id="categoryFilter" class="form-select">
+                <option value="all" data-i18n="filterAll">All interests</option>
+                <option value="view" data-i18n="filterViews">Mountain views</option>
+                <option value="heritage" data-i18n="filterHeritage">Railway and heritage</option>
+                <option value="tea" data-i18n="filterTea">Tea</option>
+                <option value="culture" data-i18n="filterCulture">Culture</option>
+                <option value="walking" data-i18n="filterWalking">Walks</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <div class="form-check">
+                <input class="form-check-input" id="savedOnly" type="checkbox">
+                <label class="form-check-label" for="savedOnly" data-i18n="savedOnly">Show saved places only</label>
+              </div>
+            </div>
+          </div>
+          <p id="favoritesStatus" class="form-status mt-3 mb-0" role="status" aria-live="polite"></p>
+          <p id="filterStatus" class="small text-muted mb-0" role="status" aria-live="polite"></p>
+        </div>
+        <div class="row g-4" id="attractionGrid">
           <div class="col-md-6 col-lg-4">
-            <article class="card destination-card h-100">
+            <article class="card destination-card h-100" data-place-id="mountain-view" data-category="view" data-interests="view,walking">
               <img src="kanchanjunga.png" class="card-img-top destination-image"
-                alt="View of the Kanchenjunga mountain range" width="800" height="550" loading="lazy" decoding="async">
+                alt="View of the Kanchenjunga mountain range" data-i18n-alt="altMountain" width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body d-flex flex-column">
-                <h3 class="h5">Mountain viewpoints</h3>
-                <p>On clear days, viewpoints around Darjeeling offer sweeping Himalayan panoramas. Tiger Hill is a well-known sunrise destination; visibility depends on the weather.</p>
+                <h3 class="h5" data-i18n="placeMountain">Mountain viewpoints</h3>
+                <p data-i18n="placeMountainCopy">On clear days, viewpoints around Darjeeling offer sweeping Himalayan panoramas. Tiger Hill is a well-known sunrise destination; visibility depends on the weather.</p>
                 <button type="button" class="btn btn-outline-primary mt-auto view-img"
                   data-bs-toggle="modal" data-bs-target="#imageModal"
                   data-image="kanchanjunga.png" data-image-alt="View of the Kanchenjunga mountain range"
-                  data-image-title="Himalayan mountain view">View photo</button>
+                  data-image-title="Himalayan mountain view" data-i18n-image-alt="altMountain" data-i18n-image-title="placeMountain">
+                  <span data-i18n="viewPhoto">View photo</span>
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary favorite-toggle mt-2"
+                  data-place-id="mountain-view" aria-pressed="false" data-i18n="savePlace">Save place</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card destination-card h-100">
-              <img src="batasia.png" class="card-img-top destination-image" alt="Batasia Loop railway landscape"
+            <article class="card destination-card h-100" data-place-id="batasia-loop" data-category="heritage" data-interests="heritage,view">
+              <img src="batasia.png" class="card-img-top destination-image" alt="Batasia Loop railway landscape" data-i18n-alt="altBatasia"
                 width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body d-flex flex-column">
-                <h3 class="h5">Batasia Loop</h3>
-                <p>See the railway negotiate a spiral loop on the hillside, with gardens and mountain scenery surrounding the track.</p>
+                <h3 class="h5" data-i18n="placeBatasia">Batasia Loop</h3>
+                <p data-i18n="placeBatasiaCopy">See the railway negotiate a spiral loop on the hillside, with gardens and mountain scenery surrounding the track.</p>
                 <button type="button" class="btn btn-outline-primary mt-auto view-img"
                   data-bs-toggle="modal" data-bs-target="#imageModal" data-image="batasia.png"
-                  data-image-alt="Batasia Loop railway landscape" data-image-title="Batasia Loop">View photo</button>
+                  data-image-alt="Batasia Loop railway landscape" data-image-title="Batasia Loop" data-i18n-image-alt="altBatasia" data-i18n-image-title="placeBatasia">
+                  <span data-i18n="viewPhoto">View photo</span>
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary favorite-toggle mt-2"
+                  data-place-id="batasia-loop" aria-pressed="false" data-i18n="savePlace">Save place</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card destination-card h-100">
-              <img src="train2.jpg" class="card-img-top destination-image" alt="Heritage train on a Darjeeling hillside"
+            <article class="card destination-card h-100" data-place-id="heritage-railway" data-category="heritage" data-interests="heritage">
+              <img src="train2.jpg" class="card-img-top destination-image" alt="Heritage train on a Darjeeling hillside" data-i18n-alt="altRailway"
                 width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body d-flex flex-column">
-                <h3 class="h5">Darjeeling Himalayan Railway</h3>
-                <p>Learn about the historic narrow-gauge railway and check current services and ticket availability before planning a ride.</p>
+                <h3 class="h5" data-i18n="placeRailway">Darjeeling Himalayan Railway</h3>
+                <p data-i18n="placeRailwayCopy">Learn about the historic narrow-gauge railway and check current services and ticket availability before planning a ride.</p>
                 <button type="button" class="btn btn-outline-primary mt-auto view-img"
                   data-bs-toggle="modal" data-bs-target="#imageModal" data-image="train2.jpg"
-                  data-image-alt="Heritage train on a Darjeeling hillside" data-image-title="Darjeeling Himalayan Railway">View photo</button>
+                  data-image-alt="Heritage train on a Darjeeling hillside" data-image-title="Darjeeling Himalayan Railway" data-i18n-image-alt="altRailway" data-i18n-image-title="placeRailway">
+                  <span data-i18n="viewPhoto">View photo</span>
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary favorite-toggle mt-2"
+                  data-place-id="heritage-railway" aria-pressed="false" data-i18n="savePlace">Save place</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card destination-card h-100">
-              <img src="tea2.png" class="card-img-top destination-image" alt="Tea estate landscape near Darjeeling"
+            <article class="card destination-card h-100" data-place-id="tea-gardens" data-category="tea" data-interests="tea,walking">
+              <img src="tea2.png" class="card-img-top destination-image" alt="Tea estate landscape near Darjeeling" data-i18n-alt="altTeaGarden"
                 width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body d-flex flex-column">
-                <h3 class="h5">Tea gardens</h3>
-                <p>Take in the rolling tea-covered hills and learn about the region's tea-growing heritage. Confirm tour access with an estate in advance.</p>
+                <h3 class="h5" data-i18n="placeTea">Tea gardens</h3>
+                <p data-i18n="placeTeaCopy">Take in the rolling tea-covered hills and learn about the region's tea-growing heritage. Confirm tour access with an estate in advance.</p>
                 <button type="button" class="btn btn-outline-primary mt-auto view-img"
                   data-bs-toggle="modal" data-bs-target="#imageModal" data-image="tea2.png"
-                  data-image-alt="Tea estate landscape near Darjeeling" data-image-title="Darjeeling tea gardens">View photo</button>
+                  data-image-alt="Tea estate landscape near Darjeeling" data-image-title="Darjeeling tea gardens" data-i18n-image-alt="altTeaGarden" data-i18n-image-title="placeTea">
+                  <span data-i18n="viewPhoto">View photo</span>
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary favorite-toggle mt-2"
+                  data-place-id="tea-gardens" aria-pressed="false" data-i18n="savePlace">Save place</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card destination-card h-100">
-              <img src="rockmonastry.png" class="card-img-top destination-image" alt="Monastery in the Darjeeling hills"
+            <article class="card destination-card h-100" data-place-id="monastery" data-category="culture" data-interests="culture">
+              <img src="rockmonastry.png" class="card-img-top destination-image" alt="Monastery in the Darjeeling hills" data-i18n-alt="altMonastery"
                 width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body d-flex flex-column">
-                <h3 class="h5">Monastery visits</h3>
-                <p>Explore the area's Buddhist heritage respectfully. Dress modestly, follow posted guidance and ask before taking photographs.</p>
+                <h3 class="h5" data-i18n="placeMonastery">Monastery visits</h3>
+                <p data-i18n="placeMonasteryCopy">Explore the area's Buddhist heritage respectfully. Dress modestly, follow posted guidance and ask before taking photographs.</p>
                 <button type="button" class="btn btn-outline-primary mt-auto view-img"
                   data-bs-toggle="modal" data-bs-target="#imageModal" data-image="rockmonastry.png"
-                  data-image-alt="Monastery in the Darjeeling hills" data-image-title="Monastery in the hills">View photo</button>
+                  data-image-alt="Monastery in the Darjeeling hills" data-image-title="Monastery in the hills" data-i18n-image-alt="altMonastery" data-i18n-image-title="placeMonastery">
+                  <span data-i18n="viewPhoto">View photo</span>
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary favorite-toggle mt-2"
+                  data-place-id="monastery" aria-pressed="false" data-i18n="savePlace">Save place</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card destination-card h-100">
-              <img src="darjeelingbg.png" class="card-img-top destination-image" alt="Hills and scenery around Darjeeling"
+            <article class="card destination-card h-100" data-place-id="town-walks" data-category="walking" data-interests="walking,culture">
+              <img src="darjeelingbg.png" class="card-img-top destination-image" alt="Hills and scenery around Darjeeling" data-i18n-alt="altTown"
                 width="800" height="550" loading="lazy" decoding="async">
               <div class="card-body d-flex flex-column">
-                <h3 class="h5">Town walks</h3>
-                <p>Explore the town on foot, from its viewpoints and heritage buildings to busy local markets. Allow extra time for steep streets.</p>
+                <h3 class="h5" data-i18n="placeTown">Town walks</h3>
+                <p data-i18n="placeTownCopy">Explore the town on foot, from its viewpoints and heritage buildings to busy local markets. Allow extra time for steep streets.</p>
                 <button type="button" class="btn btn-outline-primary mt-auto view-img"
                   data-bs-toggle="modal" data-bs-target="#imageModal" data-image="darjeelingbg.png"
-                  data-image-alt="Hills and scenery around Darjeeling" data-image-title="Darjeeling hillside">View photo</button>
+                  data-image-alt="Hills and scenery around Darjeeling" data-image-title="Darjeeling hillside" data-i18n-image-alt="altTown" data-i18n-image-title="placeTown">
+                  <span data-i18n="viewPhoto">View photo</span>
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary favorite-toggle mt-2"
+                  data-place-id="town-walks" aria-pressed="false" data-i18n="savePlace">Save place</button>
               </div>
             </article>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planner" class="section-space">
+      <div class="container">
+        <div class="section-heading mb-2">
+          <span class="accent-pill" aria-hidden="true"></span>
+          <h2 data-i18n="plannerTitle">Build a starter itinerary</h2>
+        </div>
+        <p class="section-intro mb-4" data-i18n="plannerIntro">Choose how long you have and what interests you. This flexible idea list is not a timed tour; check access and transport locally.</p>
+        <div class="planner-panel">
+          <form id="plannerForm">
+            <div class="row g-3 align-items-end">
+              <div class="col-sm-4 col-lg-3">
+                <label for="tripDays" class="form-label" data-i18n="tripLength">Trip length</label>
+                <select id="tripDays" class="form-select">
+                  <option value="1" data-i18n="oneDay">1 day</option>
+                  <option value="2" selected data-i18n="twoDays">2 days</option>
+                  <option value="3" data-i18n="threeDays">3 days</option>
+                </select>
+              </div>
+              <fieldset class="col-sm-8 col-lg-6">
+                <legend class="form-label" data-i18n="interestLabel">Interests</legend>
+                <div class="d-flex flex-wrap gap-3">
+                  <div class="form-check"><input class="form-check-input planner-interest" id="interestViews" type="checkbox" value="view" checked><label class="form-check-label" for="interestViews" data-i18n="interestViews">Views</label></div>
+                  <div class="form-check"><input class="form-check-input planner-interest" id="interestHeritage" type="checkbox" value="heritage" checked><label class="form-check-label" for="interestHeritage" data-i18n="interestHeritage">Heritage</label></div>
+                  <div class="form-check"><input class="form-check-input planner-interest" id="interestTea" type="checkbox" value="tea" checked><label class="form-check-label" for="interestTea" data-i18n="interestTea">Tea</label></div>
+                  <div class="form-check"><input class="form-check-input planner-interest" id="interestCulture" type="checkbox" value="culture" checked><label class="form-check-label" for="interestCulture" data-i18n="interestCulture">Culture and walks</label></div>
+                </div>
+              </fieldset>
+              <div class="col-lg-3">
+                <button class="btn btn-primary" type="submit" data-i18n="buildItinerary">Build itinerary</button>
+              </div>
+            </div>
+          </form>
+          <p id="plannerStatus" class="form-status mt-3 mb-2" role="status" aria-live="polite"></p>
+          <div id="itineraryResults" class="row g-3" aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -194,16 +295,16 @@
       <div class="container">
         <div class="section-heading mb-2">
           <span class="accent-pill" aria-hidden="true"></span>
-          <h2>Local food and cafés</h2>
+          <h2 data-i18n="foodTitle">Local food and cafés</h2>
         </div>
-        <p class="section-intro mb-4">Rather than relying on unverified ratings or business details, use these local flavours as a starting point and check current café information in town.</p>
+        <p class="section-intro mb-4" data-i18n="foodIntro">Use these local flavours as a starting point and check current café information in town.</p>
         <div class="row g-4">
           <div class="col-md-4">
             <article class="card content-card h-100">
               <div class="card-body p-4">
                 <span class="food-icon"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i></span>
-                <h3 class="h5 mt-3">Darjeeling tea</h3>
-                <p class="mb-0">Try a cup from the region and ask about its estate and harvest. Tea tastings and shop hours vary by location.</p>
+                <h3 class="h5 mt-3" data-i18n="foodTeaTitle">Darjeeling tea</h3>
+                <p class="mb-0" data-i18n="foodTeaCopy">Try a cup from the region and ask about its estate and harvest. Tea tastings and shop hours vary by location.</p>
               </div>
             </article>
           </div>
@@ -211,8 +312,8 @@
             <article class="card content-card h-100">
               <div class="card-body p-4">
                 <span class="food-icon"><i class="bi bi-egg-fried" aria-hidden="true"></i></span>
-                <h3 class="h5 mt-3">Momos and thukpa</h3>
-                <p class="mb-0">Look for these comforting dumplings and noodle soup at local cafés and eateries; fillings and preparation differ.</p>
+                <h3 class="h5 mt-3" data-i18n="foodMomoTitle">Momos and thukpa</h3>
+                <p class="mb-0" data-i18n="foodMomoCopy">Look for these comforting dumplings and noodle soup at local cafés and eateries; fillings and preparation differ.</p>
               </div>
             </article>
           </div>
@@ -220,13 +321,13 @@
             <article class="card content-card h-100">
               <div class="card-body p-4">
                 <span class="food-icon"><i class="bi bi-shop" aria-hidden="true"></i></span>
-                <h3 class="h5 mt-3">Cafés and bakeries</h3>
-                <p class="mb-0">Take a break at a local café or bakery. Check current opening hours and accessibility directly before visiting.</p>
+                <h3 class="h5 mt-3" data-i18n="foodCafeTitle">Cafés and bakeries</h3>
+                <p class="mb-0" data-i18n="foodCafeCopy">Take a break at a local café or bakery. Check current opening hours and accessibility directly before visiting.</p>
               </div>
             </article>
           </div>
         </div>
-        <img src="momo.png" alt="Momos served as a local food choice" class="food-image rounded-4 mt-4"
+        <img src="momo.png" alt="Momos served as a local food choice" data-i18n-alt="altMomo" class="food-image rounded-4 mt-4"
           width="800" height="500" loading="lazy" decoding="async">
       </div>
     </section>
@@ -235,45 +336,73 @@
       <div class="container">
         <div class="section-heading mb-4">
           <span class="accent-pill" aria-hidden="true"></span>
-          <h2>Things to do</h2>
+          <h2 data-i18n="thingsTitle">Things to do</h2>
         </div>
         <div class="row g-4">
           <div class="col-md-6 col-lg-3">
             <article class="card content-card h-100"><div class="card-body p-4">
-              <h3 class="h5"><i class="bi bi-sunrise-fill text-accent" aria-hidden="true"></i> Catch a sunrise</h3>
-              <p class="mb-0">Plan an early viewpoint visit, but check weather and local transport first—mountain views are never guaranteed.</p>
+              <h3 class="h5"><i class="bi bi-sunrise-fill text-accent" aria-hidden="true"></i> <span data-i18n="activitySunrise">Catch a sunrise</span></h3>
+              <p class="mb-0" data-i18n="activitySunriseCopy">Plan an early viewpoint visit, but check weather and local transport first—mountain views are never guaranteed.</p>
             </div></article>
           </div>
           <div class="col-md-6 col-lg-3">
             <article class="card content-card h-100"><div class="card-body p-4">
-              <h3 class="h5"><i class="bi bi-train-front-fill text-accent" aria-hidden="true"></i> Ride the heritage railway</h3>
-              <p class="mb-0">Check the railway's official notices and ticket availability for current routes and schedules.</p>
+              <h3 class="h5"><i class="bi bi-train-front-fill text-accent" aria-hidden="true"></i> <span data-i18n="activityRailway">Ride the heritage railway</span></h3>
+              <p class="mb-0" data-i18n="activityRailwayCopy">Check the railway's official notices and ticket availability for current routes and schedules.</p>
             </div></article>
           </div>
           <div class="col-md-6 col-lg-3">
             <article class="card content-card h-100"><div class="card-body p-4">
-              <h3 class="h5"><i class="bi bi-signpost-split-fill text-accent" aria-hidden="true"></i> Walk the hills</h3>
-              <p class="mb-0">Choose a route suited to your fitness, wear suitable shoes and ask locally about trail conditions.</p>
+              <h3 class="h5"><i class="bi bi-signpost-split-fill text-accent" aria-hidden="true"></i> <span data-i18n="activityWalk">Walk the hills</span></h3>
+              <p class="mb-0" data-i18n="activityWalkCopy">Choose a route suited to your fitness, wear suitable shoes and ask locally about trail conditions.</p>
             </div></article>
           </div>
           <div class="col-md-6 col-lg-3">
             <article class="card content-card h-100"><div class="card-body p-4">
-              <h3 class="h5"><i class="bi bi-cup-hot-fill text-accent" aria-hidden="true"></i> Taste local tea</h3>
-              <p class="mb-0">Visit a tea shop or arrange an estate visit in advance; access and experiences vary.</p>
+              <h3 class="h5"><i class="bi bi-cup-hot-fill text-accent" aria-hidden="true"></i> <span data-i18n="activityTea">Taste local tea</span></h3>
+              <p class="mb-0" data-i18n="activityTeaCopy">Visit a tea shop or arrange an estate visit in advance; access and experiences vary.</p>
             </div></article>
           </div>
         </div>
         <div class="row g-4 mt-1">
           <div class="col-lg-5">
-            <img src="hiking.png" alt="Hiking trail in the Darjeeling hills" class="activity-image rounded-4"
+            <img src="hiking.png" alt="Hiking trail in the Darjeeling hills" data-i18n-alt="altHiking" class="activity-image rounded-4"
               width="800" height="550" loading="lazy" decoding="async">
           </div>
           <div class="col-lg-7 d-flex align-items-center">
             <div class="content-card p-4 p-lg-5">
-              <h3 class="h4">A little planning goes a long way</h3>
-              <p class="mb-0">Darjeeling's steep roads, changing weather and seasonal visitor demand can affect travel times. Leave room in your plans, confirm transport and attraction details locally, and carry layers for cool or rainy weather.</p>
+              <h3 class="h4" data-i18n="planningTitle">A little planning goes a long way</h3>
+              <p class="mb-0" data-i18n="planningCopy">Darjeeling's steep roads, changing weather and seasonal visitor demand can affect travel times. Leave room in your plans, confirm transport and attraction details locally, and carry layers for cool or rainy weather.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visitor-guide" class="section-space section-tint">
+      <div class="container">
+        <div class="section-heading mb-2">
+          <span class="accent-pill" aria-hidden="true"></span>
+          <h2 data-i18n="guideTitle">Practical visitor guide</h2>
+        </div>
+        <p class="section-intro mb-4" data-i18n="guideIntro">A few general tips for a more comfortable visit. Confirm current travel and access information before you go.</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3"><article class="card content-card h-100"><div class="card-body p-4">
+            <h3 class="h5" data-i18n="guideGettingThere">Getting around</h3>
+            <p class="mb-0" data-i18n="guideGettingThereCopy">Check current shared transport, taxi and railway options with local operators. Allow extra time for steep, winding roads.</p>
+          </div></article></div>
+          <div class="col-md-6 col-lg-3"><article class="card content-card h-100"><div class="card-body p-4">
+            <h3 class="h5" data-i18n="guideWeather">Weather and packing</h3>
+            <p class="mb-0" data-i18n="guideWeatherCopy">Bring layers and rain protection. Mountain weather and visibility can change quickly, so keep plans flexible.</p>
+          </div></article></div>
+          <div class="col-md-6 col-lg-3"><article class="card content-card h-100"><div class="card-body p-4">
+            <h3 class="h5" data-i18n="guideAccess">Accessibility</h3>
+            <p class="mb-0" data-i18n="guideAccessCopy">The town has steep streets and uneven paths. Ask venues and transport providers about step-free access before visiting.</p>
+          </div></article></div>
+          <div class="col-md-6 col-lg-3"><article class="card content-card h-100"><div class="card-body p-4">
+            <h3 class="h5" data-i18n="guideRespect">Respect local places</h3>
+            <p class="mb-0" data-i18n="guideRespectCopy">Follow signs at religious sites and estates, ask before taking photographs, and carry reusable water where practical.</p>
+          </div></article></div>
         </div>
       </div>
     </section>
@@ -282,20 +411,20 @@
       <div class="container">
         <div class="section-heading mb-2">
           <span class="accent-pill" aria-hidden="true"></span>
-          <h2>Culture and seasonal events</h2>
+          <h2 data-i18n="eventsTitle">Culture and seasonal events</h2>
         </div>
-        <p class="section-intro mb-4">Festival dates and public programmes change from year to year. Confirm dates through local organisers before making travel plans.</p>
+        <p class="section-intro mb-4" data-i18n="eventsIntro">Festival dates and public programmes change from year to year. Confirm dates through local organisers before making travel plans.</p>
         <div class="row g-4">
           <div class="col-md-6">
             <article class="event-card h-100">
-              <h3 class="h5"><i class="bi bi-calendar-heart text-accent" aria-hidden="true"></i> Community festivals</h3>
-              <p class="mb-0">Darjeeling's communities celebrate a range of cultural and religious festivals throughout the year. Ask locally what is happening during your visit and attend respectfully.</p>
+              <h3 class="h5"><i class="bi bi-calendar-heart text-accent" aria-hidden="true"></i> <span data-i18n="eventsCommunity">Community festivals</span></h3>
+              <p class="mb-0" data-i18n="eventsCommunityCopy">Darjeeling's communities celebrate a range of cultural and religious festivals throughout the year. Ask locally what is happening during your visit and attend respectfully.</p>
             </article>
           </div>
           <div class="col-md-6">
             <article class="event-card h-100">
-              <h3 class="h5"><i class="bi bi-leaf-fill text-accent" aria-hidden="true"></i> Tea and local culture</h3>
-              <p class="mb-0">Seasonal tea experiences and cultural programmes may be organised by local groups or estates. Availability varies; check directly with organisers for current details.</p>
+              <h3 class="h5"><i class="bi bi-leaf-fill text-accent" aria-hidden="true"></i> <span data-i18n="eventsTea">Tea and local culture</span></h3>
+              <p class="mb-0" data-i18n="eventsTeaCopy">Seasonal tea experiences and cultural programmes may be organised by local groups or estates. Availability varies; check directly with organisers for current details.</p>
             </article>
           </div>
         </div>
@@ -306,38 +435,38 @@
       <div class="container">
         <div class="section-heading mb-2">
           <span class="accent-pill" aria-hidden="true"></span>
-          <h2>Plan your visit</h2>
+          <h2 data-i18n="contactTitle">Plan your visit</h2>
         </div>
-        <p class="section-intro mb-4">Use the form to draft your trip details. This demo does not send or store submissions.</p>
+        <p class="section-intro mb-4" id="contactIntro" data-i18n="contactIntro">Use the form to draft your trip details. This demo does not send or store submissions.</p>
         <div class="row g-4">
           <div class="col-lg-6">
             <div class="card content-card h-100">
               <div class="card-body p-4 p-lg-5">
-                <h3 class="h4">Trip enquiry</h3>
+                <h3 class="h4" data-i18n="formTitle">Trip enquiry</h3>
                 <form id="contactForm" method="post">
                   <div class="mb-3">
-                    <label class="form-label" for="name">Your name</label>
+                    <label class="form-label" for="name" data-i18n="formName">Your name</label>
                     <input class="form-control" id="name" name="name" type="text" autocomplete="name" required>
                   </div>
                   <div class="mb-3">
-                    <label class="form-label" for="email">Email address</label>
+                    <label class="form-label" for="email" data-i18n="formEmail">Email address</label>
                     <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
                   </div>
                   <div class="row">
                     <div class="col-sm-6 mb-3">
-                      <label class="form-label" for="visitDate">Preferred date</label>
+                      <label class="form-label" for="visitDate" data-i18n="formDate">Preferred date</label>
                       <input class="form-control" id="visitDate" name="visitDate" type="date">
                     </div>
                     <div class="col-sm-6 mb-3">
-                      <label class="form-label" for="travelers">Number of travellers</label>
+                      <label class="form-label" for="travelers" data-i18n="formTravelers">Number of travellers</label>
                       <input class="form-control" id="travelers" name="travelers" type="number" min="1" max="30" value="1">
                     </div>
                   </div>
                   <div class="mb-3">
-                    <label class="form-label" for="message">What would you like to explore?</label>
+                    <label class="form-label" for="message" data-i18n="formMessage">What would you like to explore?</label>
                     <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
                   </div>
-                  <button class="btn btn-primary" type="submit">Check form</button>
+                  <button class="btn btn-primary" id="formSubmit" type="submit" data-i18n="formSubmit">Check form</button>
                   <p id="formStatus" class="form-status mt-3 mb-0" role="status" aria-live="polite"></p>
                 </form>
               </div>
@@ -346,17 +475,17 @@
           <div class="col-lg-6">
             <div class="card content-card h-100">
               <div class="card-body p-4">
-                <h3 class="h4">Find Darjeeling</h3>
-                <p>Darjeeling, West Bengal, India. Use the map for orientation and confirm current routes and local conditions before travelling.</p>
+                <h3 class="h4" data-i18n="mapTitle">Find Darjeeling</h3>
+                <p data-i18n="mapCopy">Darjeeling, West Bengal, India. Use the map for orientation and confirm current routes and local conditions before travelling.</p>
                 <div class="map-wrap">
                   <iframe
                     src="https://maps.google.com/maps?q=Darjeeling%2C%20West%20Bengal%2C%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                    title="Map showing Darjeeling, West Bengal, India" loading="lazy"
+                    title="Map showing Darjeeling, West Bengal, India" data-i18n-title="mapFrameTitle" loading="lazy"
                     referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </div>
                 <a class="btn btn-outline-primary mt-3"
                   href="https://www.google.com/maps/search/?api=1&amp;query=Darjeeling%2C%20West%20Bengal%2C%20India"
-                  target="_blank" rel="noopener noreferrer">Open directions in Google Maps</a>
+                  target="_blank"                   rel="noopener noreferrer" data-i18n="mapDirections">Open directions in Google Maps</a>
               </div>
             </div>
           </div>
@@ -367,7 +496,7 @@
 
   <footer class="site-footer text-center">
     <div class="container">
-      <p class="mb-0">&copy; <span id="currentYear">2026</span> Discover Darjeeling. Travel information can change; please verify details locally.</p>
+      <p class="mb-0">&copy; <span id="currentYear">2026</span> <span data-i18n="footerCopy">Discover Darjeeling. Travel information can change; please verify details locally.</span></p>
     </div>
   </footer>
 
@@ -375,8 +504,8 @@
     <div class="modal-dialog modal-dialog-centered modal-lg">
       <div class="modal-content">
         <div class="modal-header">
-          <h2 class="modal-title fs-5" id="imageModalTitle">Photo preview</h2>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close photo preview"></button>
+          <h2 class="modal-title fs-5" id="imageModalTitle" data-i18n="modalTitle">Photo preview</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close photo preview" data-i18n-aria-label="modalClose"></button>
         </div>
         <div class="modal-body text-center">
           <img id="modalImg" class="img-fluid rounded" src="" alt="">
